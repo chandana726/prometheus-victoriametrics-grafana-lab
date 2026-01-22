@@ -1,2 +1,3 @@
 # prometheus-victoriametrics-grafana-lab
-End-to-end observability lab using Prometheus, VictoriaMetrics, and Grafana
+This repository contains Prometheus configuration for scraping node_exporter
+metrics and forwarding them to VictoriaMetrics via remote_write.
