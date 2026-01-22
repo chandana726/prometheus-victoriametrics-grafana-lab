@@ -33,3 +33,16 @@ The Prometheus configuration (`prometheus.yml`) includes:
 ```promql
 100 - (avg by (instance) (rate(node_cpu_seconds_total{mode="idle"}[1m])) * 100)
 
+---------
+
+
+## Screenshots
+
+### Prometheus Targets
+![Prometheus Targets](screenshots/prometheus-targets.png)
+
+### Grafana CPU Usage
+![Grafana CPU](screenshots/grafana-cpu-usage.png)
+
+### VictoriaMetrics Query
+![VictoriaMetrics](screenshots/victoriametrics-query.png)
