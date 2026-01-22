@@ -139,7 +139,7 @@ Switch to Code mode
 Use this query:
 100 - (avg by (instance) (rate(node_cpu_seconds_total{mode="idle"}[1m])) * 100)
 
-Save dashboard as: Save dashboard as:
+Save dashboard as: Node Observability Dashboard
 
 
 
