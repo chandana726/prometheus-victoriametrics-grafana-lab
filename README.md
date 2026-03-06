@@ -1,6 +1,6 @@
-# Prometheus + VictoriaMetrics + Grafana Observability Lab
+# Prometheus + VictoriaMetrics + Grafana Observability Dashboard
 
-This repository contains a hands-on observability lab built using:
+This repository contains a observability dashboard built using:
 
 - **Prometheus** for metrics scraping
 - **node_exporter** for host-level metrics
